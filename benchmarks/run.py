@@ -54,7 +54,7 @@ def main(argv=None):
                         json.dumps(data, indent=2, allow_nan=False) + "\n")
             print(f"{case}: {receipt['verdict']} (expected {expected[case]})")
         passed = all(r["actual"] == r["expected"] for r in results)
-        summary = {"program": "PEAICE-SIUS-001", "benchmark_id": "GIUS-BENCH-001",
+        summary = {"program": "PEAICE-SIUS-1.0", "benchmark_id": "GIUS-BENCH-1.0",
                    "scope": "synthetic mock-trace calibration", "operational_validity": "OPEN",
                    "policy_sha256": receipt["policy_sha256"],
                    "cases": results, "calibration_passed": passed}

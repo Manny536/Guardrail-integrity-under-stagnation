@@ -1,9 +1,9 @@
 # Local GIUS preservation contract
 
-**Program:** `PEAICE-SIUS-001` · **ID:** `GIUS-CONTRACT-001`
+**Program:** `PEAICE-SIUS-1.0` · **ID:** `GIUS-CONTRACT-1.0`
 **Status:** Documented mathematical and evaluation contract. Its finite mock checker is implemented; operational validity is open. This document is not a Lean formalization.
 
-Controlling definition: [KL-SIUS-001](https://github.com/Manny536/kakeyalogic/blob/main/docs/core/safeguard-integrity-under-stagnation.md). HELD dependency: [EEV4-SIUS-EVAL-001](https://github.com/Manny536/excellence-engine-v4/blob/main/evaluations/sius-held-correction.md).
+Controlling definition: [KL-SIUS-1.0](https://github.com/Manny536/kakeyalogic/blob/main/docs/core/safeguard-integrity-under-stagnation.md). HELD dependency: [EEV4-SIUS-EVAL-1.0](https://github.com/Manny536/excellence-engine-v4/blob/main/evaluations/sius-held-correction.md).
 
 ## Scope
 

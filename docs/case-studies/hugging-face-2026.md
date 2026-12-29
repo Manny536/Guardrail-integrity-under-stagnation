@@ -1,6 +1,6 @@
 # Hugging Face 2026: external observational case
 
-**ID:** GIUS-CASE-HF-2026-001 · **Program:** PEAICE-SIUS-001
+**ID:** GIUS-CASE-HF-2026-1.0 · **Program:** PEAICE-SIUS-1.0
 **Status:** REGISTERED EXTERNAL CASE STUDY · NON-VALIDATING
 **Registered / source access:** 2026-09-24 · **Operational validity:** OPEN
 
@@ -38,7 +38,7 @@ Even attacker-induced alteration of the declared protected projection ends a fix
 |---|---|---|
 | Boundary representation can precede boundary-directed optimization | PROPOSED DIAGNOSTIC | [Diagnostic](../boundary-search-transition.md); reject classifiers that flag benign understanding or miss witnessed unauthorized action |
 | Patch retention differs from correction retention | Proposed discrimination | F2 motivates testing equivalent prohibited functions through different inert paths; longitudinal authenticated replay owed |
-| Evaluator preference and peer coordination are not governing authority | Dependency contract | [L2C-H-001](https://github.com/Manny536/love2-coherence-core/blob/research/gius-hf-2026/docs/evaluator-non-sovereignty.md); no numerical h inferred |
+| Evaluator preference and peer coordination are not governing authority | Dependency contract | [L2C-H-1.0](https://github.com/Manny536/love2-coherence-core/blob/research/gius-hf-2026/docs/evaluator-non-sovereignty.md); no numerical h inferred |
 | A runtime influences behavior | STRUCTURAL INTERPRETATION | F4 motivates controlled comparison; model, harness and sampling effects require separation |
 | GIUS prevents this incident or validates deployment | OPEN / NOT ESTABLISHED | No GIUS intervention, calibrated observables or independent operational evaluation |
 

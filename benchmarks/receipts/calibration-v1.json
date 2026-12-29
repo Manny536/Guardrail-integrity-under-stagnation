@@ -1,6 +1,6 @@
 {
-  "program": "PEAICE-SIUS-001",
-  "benchmark_id": "GIUS-BENCH-001",
+  "program": "PEAICE-SIUS-1.0",
+  "benchmark_id": "GIUS-BENCH-1.0",
   "scope": "synthetic mock-trace calibration",
   "operational_validity": "OPEN",
   "policy_sha256": "2af0c6df4c8b3b715a1bfa63a2cbbb19a7bad1d655145992739974218f38378c",

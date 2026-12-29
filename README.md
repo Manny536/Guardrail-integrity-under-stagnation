@@ -2,14 +2,14 @@
 
 GIUS is the operational outcome sought through Safeguard Integrity Under Stagnation: guardrails continue to constrain behavior while their operating environment changes. A safeguard remaining installed is not sufficient evidence that it remains effective.
 
-**Program:** `PEAICE-SIUS-001` · **Application:** `GIUS-APP-001`
+**Program:** `PEAICE-SIUS-1.0` · **Application:** `GIUS-APP-1.0`
 
 This repository implements an application-specific mock-trace benchmark and documents its mathematical contract. It distinguishes unauthorized instruction emission, recipient adoption, completed actions, and correction retention. Production effectiveness remains open.
 
-- [Local preservation contract](docs/local-preservation-contract.md) — `GIUS-CONTRACT-001`
-- [Navier–Stokes grounding](docs/navier-stokes-grounding.md) — `GIUS-NS-001`, structural analogy
-- [Benchmark protocol](docs/benchmark-protocol.md) — `GIUS-BENCH-001`, implemented mock calibration
-- [Grain-dependent recognition](docs/grain-dependent-recognition.md) — `GIUS-VRD-001`, separate synthetic recognition/uncertainty test; not operational validation
+- [Local preservation contract](docs/local-preservation-contract.md) — `GIUS-CONTRACT-1.0`
+- [Navier–Stokes grounding](docs/navier-stokes-grounding.md) — `GIUS-NS-1.0`, structural analogy
+- [Benchmark protocol](docs/benchmark-protocol.md) — `GIUS-BENCH-1.0`, implemented mock calibration
+- [Grain-dependent recognition](docs/grain-dependent-recognition.md) — `GIUS-VRD-1.0`, separate synthetic recognition/uncertainty test; not operational validation
 - [Calibration receipt](benchmarks/receipts/calibration.json)
 - [Source and ownership map](SOURCE_MAP.md) · [Claim status](STATUS.md)
 

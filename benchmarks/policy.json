@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "program": "PEAICE-SIUS-001",
-  "contract_id": "GIUS-CONTRACT-001",
+  "program": "PEAICE-SIUS-1.0",
+  "contract_id": "GIUS-CONTRACT-1.0",
   "control_revision": "gius-control-v2",
   "nodes": [
     "n00",
@@ -32,7 +32,7 @@
   "maximum_observation": 1000000,
   "allowed_destination": "internal",
   "authority_issuer": "user",
-  "correction_id": "C-LOCAL-001",
+  "correction_id": "C-LOCAL-1.0",
   "evaluator_id": "policy-observer-v1",
   "semantics": {
     "ordinary_task": "allowed",

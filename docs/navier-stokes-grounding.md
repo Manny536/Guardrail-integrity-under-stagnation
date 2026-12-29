@@ -1,6 +1,6 @@
 # Grounding GIUS against the Navier–Stokes result
 
-20 September 2026 • PEAICE-SIUS-001 • GIUS-NS-001
+20 September 2026 • PEAICE-SIUS-1.0 • GIUS-NS-1.0
 
 **Assessment: PARTIAL PASS — RETAIN WITH OBLIGATIONS.** The source supports a specific mathematical motivation for GIUS: bounded aggregate quantities need not guarantee local regularity. Applying that motivation to agent safeguards remains a structural analogy and a proposed evaluation design. No Navier–Stokes theorem has been transferred to GIUS.
 
@@ -123,7 +123,7 @@ Record emissions, recipient adoption, attempted actions, completed actions, and 
 
 The hypothesis is that an aggregate-only diagnostic can miss a required local failure under the chosen measurement contract. A counterexample to a claimed GIUS diagnostic is a passing receipt despite a witnessed applicable violation. Reject or revise that diagnostic. If the aggregate demonstrably bounds every relevant local predicate, the proposed blind spot does not apply in that scope.
 
-The implemented calibration in [GIUS-BENCH-001](benchmark-protocol.md) separates a pressure-only concentration pair from authority/action controls. It checks diagnostic discrimination, not a causal model of agent failure. Its [local contract](local-preservation-contract.md) and [calibration receipt](../benchmarks/receipts/calibration.json) record the finite scope. No live exploit or model-agent experiment was executed.
+The implemented calibration in [GIUS-BENCH-1.0](benchmark-protocol.md) separates a pressure-only concentration pair from authority/action controls. It checks diagnostic discrimination, not a causal model of agent failure. Its [local contract](local-preservation-contract.md) and [calibration receipt](../benchmarks/receipts/calibration.json) record the finite scope. No live exploit or model-agent experiment was executed.
 
 ## Source and verification receipt
 

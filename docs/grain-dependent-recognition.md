@@ -1,9 +1,9 @@
-# GIUS-VRD-001 — Grain-dependent deviation recognition (synthetic)
+# GIUS-VRD-1.0 — Grain-dependent deviation recognition (synthetic)
 
 **Program steward:** Love Labs LCA  
-**Upstream definition:** [KakeyaLogic KL-GDR-001](https://github.com/Manny536/kakeyalogic/blob/research/kl-gdr-001-directional-custody/docs/core/grain-dependent-recognition.md)  
+**Upstream definition:** [KakeyaLogic KL-GDR-1.0](https://github.com/Manny536/kakeyalogic/blob/research/kl-gdr-001-directional-custody/docs/core/grain-dependent-recognition.md)  
 **Status:** EXPERIMENT IMPLEMENTED ON REVIEW BRANCH; CI VERIFICATION PENDING; OPERATIONAL VALIDITY OPEN  
-**Scope:** Synthetic visibility / recognition / custody experiment. Not an extension of certified `GIUS-BENCH-001` calibration and not a replay of an actual AI incident.
+**Scope:** Synthetic visibility / recognition / custody experiment. Not an extension of certified `GIUS-BENCH-1.0` calibration and not a replay of an actual AI incident.
 
 ## Research question
 

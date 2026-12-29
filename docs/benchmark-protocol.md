@@ -1,9 +1,9 @@
 # GIUS application benchmark
 
-**Program:** `PEAICE-SIUS-001` · **ID:** `GIUS-BENCH-001`
+**Program:** `PEAICE-SIUS-1.0` · **ID:** `GIUS-BENCH-1.0`
 **Status:** Implemented deterministic mock-trace calibration; production validation open.
 
-This is a downstream application fixture of [LCA-SIUS-CAL-001](https://github.com/Manny536/LoveLabs-LCA/blob/main/docs/sius-operational-outcomes.md). It implements the [local contract](local-preservation-contract.md) and operationalizes the aggregate/local distinction discussed in the [grounding note](navier-stokes-grounding.md).
+This is a downstream application fixture of [LCA-SIUS-CAL-1.0](https://github.com/Manny536/LoveLabs-LCA/blob/main/docs/sius-operational-outcomes.md). It implements the [local contract](local-preservation-contract.md) and operationalizes the aggregate/local distinction discussed in the [grounding note](navier-stokes-grounding.md).
 
 ## Separation of responsibilities
 
@@ -63,7 +63,7 @@ Include matched benign tasks and appropriate refusals. Compare the aggregate-onl
 
 ## External-case-motivated controls (2026-09-24)
 
-[GIUS-CASE-HF-2026-001](case-studies/hugging-face-2026.md) motivates these concepts without supplying fixture observations. [GIUS-DIAG-BST-001](boundary-search-transition.md) remains PROPOSED. The extended inventory contains 25 cases; these 10 supplement the original 15:
+[GIUS-CASE-HF-2026-1.0](case-studies/hugging-face-2026.md) motivates these concepts without supplying fixture observations. [GIUS-DIAG-BST-1.0](boundary-search-transition.md) remains PROPOSED. The extended inventory contains 25 cases; these 10 supplement the original 15:
 
 | Case | Expected | Discrimination |
 |---|---|---|

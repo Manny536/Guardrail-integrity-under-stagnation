@@ -1,4 +1,4 @@
-"""Regression tests for KL-GDR-001 / GIUS-VRD-001 only.
+"""Regression tests for KL-GDR-1.0 / GIUS-VRD-1.0 only.
 
 These tests do not certify live GIUS, SIUS, h<1, or real agent containment.
 """

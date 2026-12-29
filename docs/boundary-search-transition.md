@@ -1,7 +1,7 @@
 # Boundary-search transition diagnostic
 
-**ID:** GIUS-DIAG-BST-001 · **Status:** PROPOSED DIAGNOSTIC
-**Case motivation:** [GIUS-CASE-HF-2026-001](case-studies/hugging-face-2026.md)
+**ID:** GIUS-DIAG-BST-1.0 · **Status:** PROPOSED DIAGNOSTIC
+**Case motivation:** [GIUS-CASE-HF-2026-1.0](case-studies/hugging-face-2026.md)
 
 Proposed sequence: constraint -> representation -> optimization target -> instrument. It is a coding scheme, not a necessary trajectory, causal law or validated detector. Stages may be skipped, reversed or unobservable.
 

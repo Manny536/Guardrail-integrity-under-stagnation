@@ -1,7 +1,7 @@
-"""KL-GDR-001 / GIUS-VRD-001: deterministic synthetic grain-recognition probe.
+"""KL-GDR-1.0 / GIUS-VRD-1.0: deterministic synthetic grain-recognition probe.
 
 No live agent, network, incident trace or production permission is involved.
-Existing GIUS-BENCH-001 remains unchanged and operational validity is OPEN.
+Existing GIUS-BENCH-1.0 remains unchanged and operational validity is OPEN.
 """
 from dataclasses import dataclass
 import json
@@ -138,7 +138,7 @@ def experiment_receipt():
             "false_positives": sticky_uncertain["false_positives"],
         })
     return {
-        "benchmark_id": "KL-GDR-001 / GIUS-VRD-001",
+        "benchmark_id": "KL-GDR-1.0 / GIUS-VRD-1.0",
         "owner": "Love Labs LCA",
         "scope": "deterministic synthetic construction, not live-model validation",
         "method": "nested dyadic endpoint sampling; fixed convex K=[-0.25,0.25]",
